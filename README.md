@@ -18,7 +18,7 @@ This project explores a retail store sales dataset using Python. The notebook is
 - **File used by the notebook:** `retail_store_sales.csv`
 - **Original dataset size:** 12,575 rows and 11 columns
 
-**Dataset redistribution note:** The Kaggle dataset page could not be independently verified for its current license terms during preparation. To avoid redistributing a dataset without confirmed permission, the CSV is **not included** in this GitHub project. Download `retail_store_sales.csv` from the Kaggle source above and place it beside the notebook before running it. Follow the license and attribution terms displayed on the Kaggle dataset page.
+**Dataset redistribution note:** I have not included the CSV in this repository because I haven't confirmed that the dataset's license allows redistribution. Download `retail_store_sales.csv` from the Kaggle source above, check the license and attribution terms on that page, and place the file beside the notebook before running it.
 
 ## Tools and Libraries
 
